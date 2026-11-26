@@ -1,0 +1,514 @@
+{
+  "corpus_name": "FinQA Financial Earnings & Multi-Column Balance Sheet Corpus",
+  "documents": [
+    {
+      "doc_id": "FINQA-NVDA-Q4",
+      "title": "Consolidated Segment Revenue Breakdown (USD Millions)",
+      "page": 14,
+      "layout_type": "financial_table",
+      "columns": [
+        "Segment",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Segment": "Data Center",
+          "FY2024": 47525,
+          "FY2025": 115186,
+          "FY2026": 168400
+        },
+        {
+          "Segment": "Gaming",
+          "FY2024": 10447,
+          "FY2025": 11350,
+          "FY2026": 12800
+        },
+        {
+          "Segment": "Professional Visualization",
+          "FY2024": 1553,
+          "FY2025": 1875,
+          "FY2026": 2410
+        },
+        {
+          "Segment": "Automotive",
+          "FY2024": 1091,
+          "FY2025": 1694,
+          "FY2026": 2950
+        }
+      ],
+      "footnote": "All figures in USD Millions. Data Center includes Compute and Networking platforms."
+    },
+    {
+      "doc_id": "FINQA-GAAP-RECON",
+      "title": "GAAP to Non-GAAP Gross Margin Reconciliation (Chart & Table)",
+      "page": 22,
+      "layout_type": "chart_and_table",
+      "columns": [
+        "Metric",
+        "Q1_2025",
+        "Q2_2025",
+        "Q3_2025",
+        "Q4_2025"
+      ],
+      "rows": [
+        {
+          "Metric": "GAAP Gross Margin (%)",
+          "Q1_2025": 78.4,
+          "Q2_2025": 75.1,
+          "Q3_2025": 74.6,
+          "Q4_2025": 73.0
+        },
+        {
+          "Metric": "Stock-Based Compensation Impact (%)",
+          "Q1_2025": 0.4,
+          "Q2_2025": 0.5,
+          "Q3_2025": 0.4,
+          "Q4_2025": 0.5
+        },
+        {
+          "Metric": "Non-GAAP Gross Margin (%)",
+          "Q1_2025": 78.9,
+          "Q2_2025": 75.7,
+          "Q3_2025": 75.0,
+          "Q4_2025": 73.5
+        }
+      ],
+      "footnote": "Non-GAAP excludes stock-based compensation and acquisition-related intangible amortization."
+    },
+    {
+      "doc_id": "FINQA-MSFT-CLOUD",
+      "title": "Microsoft Intelligent Cloud & Segment Revenue (USD Millions)",
+      "page": 8,
+      "layout_type": "financial_table",
+      "columns": [
+        "Segment",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Segment": "Intelligent Cloud",
+          "FY2024": 105360,
+          "FY2025": 128900,
+          "FY2026": 159836
+        },
+        {
+          "Segment": "Productivity and Business Processes",
+          "FY2024": 77728,
+          "FY2025": 86420,
+          "FY2026": 95926
+        },
+        {
+          "Segment": "More Personal Computing",
+          "FY2024": 62034,
+          "FY2025": 64100,
+          "FY2026": 66664
+        }
+      ],
+      "footnote": "USD Millions. Intelligent Cloud includes Azure and server products."
+    },
+    {
+      "doc_id": "FINQA-AAPL-MIX",
+      "title": "Apple Services vs Product Net Sales (USD Millions)",
+      "page": 11,
+      "layout_type": "financial_table",
+      "columns": [
+        "Category",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Category": "Apple Services",
+          "FY2024": 96169,
+          "FY2025": 108670,
+          "FY2026": 122797
+        },
+        {
+          "Category": "iPhone Hardware",
+          "FY2024": 201183,
+          "FY2025": 209230,
+          "FY2026": 217599
+        },
+        {
+          "Category": "Mac & iPad",
+          "FY2024": 56684,
+          "FY2025": 60085,
+          "FY2026": 63690
+        }
+      ],
+      "footnote": "USD Millions. Fiscal year ended September."
+    },
+    {
+      "doc_id": "FINQA-TSMC-NODES",
+      "title": "TSMC Wafer Revenue by Process Technology Node (USD Millions)",
+      "page": 5,
+      "layout_type": "chart_and_table",
+      "columns": [
+        "Node",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Node": "3nm Advanced Node",
+          "FY2024": 16200,
+          "FY2025": 29160,
+          "FY2026": 43740
+        },
+        {
+          "Node": "5nm HPC Node",
+          "FY2024": 30600,
+          "FY2025": 35190,
+          "FY2026": 38709
+        },
+        {
+          "Node": "7nm and Mature",
+          "FY2024": 43200,
+          "FY2025": 41040,
+          "FY2026": 38988
+        }
+      ],
+      "footnote": "USD Millions converted at TWD/USD 31.5."
+    },
+    {
+      "doc_id": "FINQA-GOOGL-CLOUD",
+      "title": "Alphabet Cloud & Search Operating Metrics (USD Millions)",
+      "page": 17,
+      "layout_type": "financial_table",
+      "columns": [
+        "Segment",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Segment": "Google Cloud Revenue",
+          "FY2024": 43229,
+          "FY2025": 57062,
+          "FY2026": 75322
+        },
+        {
+          "Segment": "Google Search & Other",
+          "FY2024": 198084,
+          "FY2025": 221854,
+          "FY2026": 244039
+        },
+        {
+          "Segment": "YouTube Ads",
+          "FY2024": 36147,
+          "FY2025": 41569,
+          "FY2026": 46973
+        }
+      ],
+      "footnote": "USD Millions. Google Cloud includes GCP and Google Workspace."
+    },
+    {
+      "doc_id": "FINQA-AMZN-AWS",
+      "title": "Amazon AWS & Digital Advertising Revenue (USD Millions)",
+      "page": 19,
+      "layout_type": "financial_table",
+      "columns": [
+        "Segment",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Segment": "AWS Cloud",
+          "FY2024": 107556,
+          "FY2025": 127992,
+          "FY2026": 153590
+        },
+        {
+          "Segment": "Amazon Advertising",
+          "FY2024": 56214,
+          "FY2025": 68581,
+          "FY2026": 82297
+        },
+        {
+          "Segment": "North America Retail",
+          "FY2024": 387497,
+          "FY2025": 422372,
+          "FY2026": 456162
+        }
+      ],
+      "footnote": "USD Millions. AWS includes Trainium and Bedrock inference services."
+    },
+    {
+      "doc_id": "FINQA-META-APPS",
+      "title": "Meta Family of Apps vs Reality Labs (USD Millions)",
+      "page": 9,
+      "layout_type": "financial_table",
+      "columns": [
+        "Division",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Division": "Family of Apps",
+          "FY2024": 162355,
+          "FY2025": 191579,
+          "FY2026": 222232
+        },
+        {
+          "Division": "Reality Labs",
+          "FY2024": 2146,
+          "FY2025": 2468,
+          "FY2026": 2912
+        }
+      ],
+      "footnote": "USD Millions. Family of Apps includes Instagram, Facebook, WhatsApp."
+    },
+    {
+      "doc_id": "FINQA-AMD-DC",
+      "title": "AMD Data Center & Client Segment Revenue (USD Millions)",
+      "page": 12,
+      "layout_type": "financial_table",
+      "columns": [
+        "Segment",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Segment": "AMD Data Center",
+          "FY2024": 12570,
+          "FY2025": 19484,
+          "FY2026": 28252
+        },
+        {
+          "Segment": "AMD Client",
+          "FY2024": 7054,
+          "FY2025": 8465,
+          "FY2026": 9735
+        },
+        {
+          "Segment": "AMD Embedded",
+          "FY2024": 3558,
+          "FY2025": 3736,
+          "FY2026": 4110
+        }
+      ],
+      "footnote": "USD Millions. AMD Data Center includes Instinct MI325X and EPYC CPUs."
+    },
+    {
+      "doc_id": "FINQA-AVGO-AI",
+      "title": "Broadcom AI Semiconductor vs Software Revenue (USD Millions)",
+      "page": 7,
+      "layout_type": "financial_table",
+      "columns": [
+        "Segment",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Segment": "Broadcom AI Semiconductors",
+          "FY2024": 12200,
+          "FY2025": 19520,
+          "FY2026": 29280
+        },
+        {
+          "Segment": "Infrastructure Software",
+          "FY2024": 21500,
+          "FY2025": 24725,
+          "FY2026": 27692
+        }
+      ],
+      "footnote": "USD Millions. Includes custom AI XPUs and VMware Cloud Foundation."
+    },
+    {
+      "doc_id": "FINQA-CAPEX-HYPERSCALE",
+      "title": "Hyperscaler AI Infrastructure CapEx Comparison (USD Millions)",
+      "page": 3,
+      "layout_type": "chart_and_table",
+      "columns": [
+        "Company",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "rows": [
+        {
+          "Company": "Microsoft CapEx",
+          "FY2024": 55700,
+          "FY2025": 80200,
+          "FY2026": 96240
+        },
+        {
+          "Company": "Alphabet CapEx",
+          "FY2024": 52500,
+          "FY2025": 75000,
+          "FY2026": 86250
+        },
+        {
+          "Company": "Meta CapEx",
+          "FY2024": 39200,
+          "FY2025": 62720,
+          "FY2026": 75264
+        }
+      ],
+      "footnote": "USD Millions. Capital expenditures for AI data centers and GPU clusters."
+    },
+    {
+      "doc_id": "FINQA-FCF-CONSOL",
+      "title": "Free Cash Flow & R&D Intensity Benchmarks (USD Millions)",
+      "page": 25,
+      "layout_type": "financial_table",
+      "columns": [
+        "Metric",
+        "Q1_2025",
+        "Q2_2025",
+        "Q3_2025",
+        "Q4_2025"
+      ],
+      "rows": [
+        {
+          "Metric": "Consolidated Free Cash Flow",
+          "Q1_2025": 14900,
+          "Q2_2025": 16800,
+          "Q3_2025": 18400,
+          "Q4_2025": 21160
+        },
+        {
+          "Metric": "R&D Operating Expense",
+          "Q1_2025": 3100,
+          "Q2_2025": 3350,
+          "Q3_2025": 3600,
+          "Q4_2025": 3960
+        }
+      ],
+      "footnote": "USD Millions. Free Cash Flow equals Operating Cash Flow minus CapEx."
+    }
+  ],
+  "benchmark_queries": [
+    {
+      "id": "FQ-1",
+      "query": "What was Data Center revenue in FY2026 and what is its YoY growth percentage from FY2025?",
+      "target_doc": "FINQA-NVDA-Q4",
+      "target_row": "Data Center",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 168400,
+      "expected_yoy_pct": 46.2
+    },
+    {
+      "id": "FQ-2",
+      "query": "What was Automotive revenue in FY2026 and its YoY growth from FY2025?",
+      "target_doc": "FINQA-NVDA-Q4",
+      "target_row": "Automotive",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 2950,
+      "expected_yoy_pct": 74.14
+    },
+    {
+      "id": "FQ-3",
+      "query": "What was Non-GAAP Gross Margin (%) in Q4_2025?",
+      "target_doc": "FINQA-GAAP-RECON",
+      "target_row": "Non-GAAP Gross Margin (%)",
+      "col_to": "Q4_2025",
+      "expected_value": 73.5
+    },
+    {
+      "id": "FQ-4",
+      "query": "What was Intelligent Cloud revenue in FY2026 and its YoY growth from FY2025?",
+      "target_doc": "FINQA-MSFT-CLOUD",
+      "target_row": "Intelligent Cloud",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 159836,
+      "expected_yoy_pct": 24.0
+    },
+    {
+      "id": "FQ-5",
+      "query": "What was Apple Services revenue in FY2026 and its YoY growth from FY2025?",
+      "target_doc": "FINQA-AAPL-MIX",
+      "target_row": "Apple Services",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 122797,
+      "expected_yoy_pct": 13.0
+    },
+    {
+      "id": "FQ-6",
+      "query": "What was 3nm Advanced Node revenue in FY2026 and its YoY growth from FY2025?",
+      "target_doc": "FINQA-TSMC-NODES",
+      "target_row": "3nm Advanced Node",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 43740,
+      "expected_yoy_pct": 50.0
+    },
+    {
+      "id": "FQ-7",
+      "query": "What was Google Cloud Revenue in FY2026 and its YoY growth from FY2025?",
+      "target_doc": "FINQA-GOOGL-CLOUD",
+      "target_row": "Google Cloud Revenue",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 75322,
+      "expected_yoy_pct": 32.0
+    },
+    {
+      "id": "FQ-8",
+      "query": "What was AWS Cloud revenue in FY2026 and its YoY growth from FY2025?",
+      "target_doc": "FINQA-AMZN-AWS",
+      "target_row": "AWS Cloud",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 153590,
+      "expected_yoy_pct": 20.0
+    },
+    {
+      "id": "FQ-9",
+      "query": "What was AMD Data Center revenue in FY2026 and its YoY growth from FY2025?",
+      "target_doc": "FINQA-AMD-DC",
+      "target_row": "AMD Data Center",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 28252,
+      "expected_yoy_pct": 45.0
+    },
+    {
+      "id": "FQ-10",
+      "query": "What was Broadcom AI Semiconductors revenue in FY2026 and its YoY growth from FY2025?",
+      "target_doc": "FINQA-AVGO-AI",
+      "target_row": "Broadcom AI Semiconductors",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 29280,
+      "expected_yoy_pct": 50.0
+    },
+    {
+      "id": "FQ-11",
+      "query": "What was Microsoft CapEx in FY2026 and its YoY growth from FY2025?",
+      "target_doc": "FINQA-CAPEX-HYPERSCALE",
+      "target_row": "Microsoft CapEx",
+      "col_from": "FY2025",
+      "col_to": "FY2026",
+      "expected_value": 96240,
+      "expected_yoy_pct": 20.0
+    },
+    {
+      "id": "FQ-12",
+      "query": "What was Consolidated Free Cash Flow in Q4_2025?",
+      "target_doc": "FINQA-FCF-CONSOL",
+      "target_row": "Consolidated Free Cash Flow",
+      "col_to": "Q4_2025",
+      "expected_value": 21160
+    }
+  ]
+}
