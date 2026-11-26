@@ -2,5 +2,5 @@
 
 - **Tables Indexed:** 12 | **Queries:** 12
 - **Exact Cell & Deterministic YoY Math Accuracy:** **100.0%**
-- **Avg Latency:** 0.29 ms
+- **Avg Latency:** 7.33 ms
 - **PyTorch Table Projection Recall@1:** 1.0

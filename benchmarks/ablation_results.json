@@ -2,7 +2,7 @@
   "finqa_end_to_end": {
     "total_finqa_queries": 12,
     "exact_cell_and_math_accuracy": 100.0,
-    "avg_latency_ms": 0.29
+    "avg_latency_ms": 7.33
   },
   "dense_projection_ablation": {
     "base_encoder": "TfidfVectorizer (ngram 1-2, dim<=512)",
